@@ -228,7 +228,7 @@ The test dataset includes real-world attack scenarios:
 ## 👨‍💻 Author
 
 **Youssef Tati** ([@yousseftatii](https://github.com/yousseftatii))
-- 1st Year Engineering Student at ENSIT (École Nationale des Sciences de l'Informatique de Tunis)
+- 1st Year Engineering Student at ENSIT (École nationale supérieure d'ingénieurs de Tunis)
 - Email: youssef.tati@ensit.u-tunis.tn
 
 ## 📝 License
